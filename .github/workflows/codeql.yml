@@ -21,13 +21,13 @@ jobs:
         language: [ 'cpp' ]
     steps:
       - name: Checkout Studio
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           path: SHantilly-Studio
           fetch-depth: 0
 
       - name: Checkout Core (Dependency)
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: helton-godoy/SHantilly
           path: SHantilly
